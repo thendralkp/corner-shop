@@ -4,3 +4,5 @@
 - Day 3: Added a ruleset to protect main. A direct push to main was rejected, so changes now need a pull request and a passing build.
 - Day 4: Broke a test on purpose to see CI fail. Learned git revert, why to revert by commit ID, how -m 1 works for merge commits, and how to close a PR and delete a branch.
 - Day 5: Installed Docker in WSL, wrote my first Dockerfile, built the corner-shop image and ran the app in a container on port 8080.
+- Day 6: Built and ran the app with Docker. Learned image vs container, port mapping, options before the image name, rm vs rmi, and .dockerignore. Next: multi-stage build.
+
