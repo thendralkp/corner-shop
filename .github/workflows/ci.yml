@@ -17,3 +17,5 @@ jobs:
           cache: maven
       - name: Build and test
         run: mvn -B verify
+      - name: Build Docker image
+        run: docker build -t corner-shop:${{ github.sha }} .
