@@ -23,3 +23,7 @@ jobs:
         run: |
           docker run -d --name smoke -p 8080:8080 corner-shop:${{github.sha}} 
           curl -i --fail --retry 10 --retry-delay 3 --retry-all-errors http://localhost:8080/
+
+      - name: Show container logs
+        if: failure()
+        run: docker logs smoke
