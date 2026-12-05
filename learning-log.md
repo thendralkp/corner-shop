@@ -6,3 +6,7 @@
 - Day 5: Installed Docker in WSL, wrote my first Dockerfile, built the corner-shop image and ran the app in a container on port 8080.
 - Day 6: Built and ran the app with Docker. Learned image vs container, port mapping, options before the image name, rm vs rmi, and .dockerignore. Next: multi-stage build.
 
+
+- Day 7: Rewrote the Dockerfile as a multi-stage build (Maven build stage + JRE run stage); learned layer caching (copy pom.xml first) and how to choose base images; compared image sizes.
+- Day 8: Added Docker build, a curl smoke test and failure logs to CI; fixed a flaky smoke test with --retry-all-errors; ran an incident drill tracing an image tag to its commit; used reset, reflog and cherry-pick.
+- Day 9: Slimmed the image from 577MB to 382MB (Alpine 415MB, then distroless); learned the security vs debugging trade-off (no shell in distroless); added dev (Alpine) and prod (distroless) targets with prod as the default; cleaned up old images and containers.
