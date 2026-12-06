@@ -18,7 +18,7 @@ jobs:
       - name: Build and test
         run: mvn -B verify
       - name: Build Docker image
-        run: docker build -t corner-shop:${{ github.sha }} . 
+        run: docker build --target prod -t corner-shop:${{ github.sha }} . 
       - name: smoke test
         run: |
           docker run -d --name smoke -p 8080:8080 corner-shop:${{github.sha}} 
