@@ -36,4 +36,6 @@ jobs:
           IMAGE=ghcr.io/thendralkp/corner-shop
           docker tag corner-shop:${{ github.sha }} $IMAGE:${{ github.sha }}
           docker push $IMAGE:${{ github.sha }}
+          docker tag corner-shop:${{ github.sha }} $IMAGE:latest
+          docker push $IMAGE:latest
       
