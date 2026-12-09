@@ -47,3 +47,4 @@ git push -u origin main
 - Never commit passwords or keys to the repo.
 
 - Teammate Test
+- - Added owners
