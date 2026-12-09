@@ -45,3 +45,5 @@ git push -u origin main
 - The `prod` profile reads `DB_URL`, `DB_USER` and `DB_PASSWORD` from environment variables
   and is meant for PostgreSQL on AWS RDS. Start with `SPRING_PROFILES_ACTIVE=prod`.
 - Never commit passwords or keys to the repo.
+
+- Teammate Test
